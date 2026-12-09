@@ -7,7 +7,7 @@ Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
 - **Izvēlētais variants:** tkinter
 
 ## Plānotie uzlabojumi
-- UI uzlabojums
+- GUI uzlabojums
 - Atziņu pievienošana
 
 ## Kā palaist?
