@@ -1,6 +1,6 @@
 # Filmu un spēļu katalogs v0.1 (B variants - Tkinter)
 import tkinter as tk
-from tkinter import font
+from tkinter import font    
 import customtkinter as ctk
 
 katalogs = [
@@ -60,37 +60,40 @@ def pievienot_ierakstu():
 
 logs = ctk.CTk()
 logs.title("Filmu un spēļu katalogs v0.1")
-logs.geometry("450x500")
+logs.geometry("500x800")
 logs.configure(bg=BG_COLOR)
 
-ctk.CTkLabel(logs, text="Mans katalogs", font=("Segoe UI", 18, "bold")).pack(pady=10)
+mans_fonts = ctk.CTkFont(family="JetBrains Mono", size=13, weight="bold")
+virsraksta_fonts = ctk.CTkFont(family="JetBrains Mono", size=18, weight="bold")
+
+ctk.CTkLabel(logs, text="Mans katalogs", font=(virsraksta_fonts)).pack(pady=10)
 
 saraksta_logs = ctk.CTkTextbox(logs, width=390, height=160, corner_radius=15)
 saraksta_logs.pack(pady=5)
 
 
-tk.Label(logs, text="Nosaukums:").pack()
-ievade_nosaukums = tk.Entry(logs)
+ctk.CTkLabel(logs, text="Nosaukums:", font=(mans_fonts)).pack()
+ievade_nosaukums = ctk.CTkEntry(logs,corner_radius=5)
 ievade_nosaukums.pack()
 
-tk.Label(logs, text="Tips (Filma/Spēle):").pack()
-tips_var = tk.StringVar(value="Filma")   # Noklusējuma vērtība
-izvelne = tk.OptionMenu(logs, tips_var, "Filma", "Spēle") # Izveido izvēles menu, kurā var izvēlēties no vērtīobām "Filma" vai "Spēle"
+ctk.CTkLabel(logs, text="Tips (Filma/Spēle):", font=(mans_fonts)).pack()
+tips_var = ctk.StringVar(value="Filma")   # Noklusējuma vērtība
+izvelne = ctk.CTkOptionMenu(logs, values=["Filma", "Spēle"], variable=tips_var)
 izvelne.pack()
 
-tk.Label(logs, text="Žanrs:").pack()
-ievade_zanrs = tk.Entry(logs)
+ctk.CTkLabel(logs, text="Žanrs:", font=(mans_fonts)).pack()
+ievade_zanrs = ctk.CTkEntry(logs,corner_radius=5)
 ievade_zanrs.pack()
 
-tk.Label(logs, text="Vērtējums (0-10):").pack()
-ievade_vertejums = tk.Entry(logs)
+ctk.CTkLabel(logs, text="Vērtējums (0-10):", font=(mans_fonts)).pack()
+ievade_vertejums = ctk.CTkEntry(logs,corner_radius=5)
 ievade_vertejums.pack()
 
-tk.Label(logs, text="Statuss (Pabeigts/Plānots):").pack()
-ievade_statuss = tk.Entry(logs)
+ctk.CTkLabel(logs, text="Statuss (Pabeigts/Plānots):", font=(mans_fonts)).pack()
+ievade_statuss = ctk.CTkEntry(logs,corner_radius=5)
 ievade_statuss.pack()
 
-tk.Button(logs, text="Pievienot", command=pievienot_ierakstu).pack(pady=10)
+ctk.CTkButton(logs, text="Pievienot", command=pievienot_ierakstu).pack(pady=10)
 
 atjaunot_sarakstu()
 logs.mainloop()
