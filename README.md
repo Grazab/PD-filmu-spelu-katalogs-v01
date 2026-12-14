@@ -17,4 +17,4 @@ TODO: pievieno īsu lietotāja ceļvedi.
 TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
 
 ## Licence
-Nav norādīta.
+MIT
