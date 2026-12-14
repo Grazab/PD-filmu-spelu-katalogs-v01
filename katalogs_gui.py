@@ -24,7 +24,7 @@ def atjaunot_sarakstu():
     saraksta_logs.configure(state="normal")
     saraksta_logs.delete("1.0", "end")
     for ieraksts in katalogs:
-        teksts = f"{ieraksts['nosaukums']} ({ieraksts['tips']}) - {ieraksts['vertejums']}/10"
+        teksts = f"--{ieraksts['nosaukums']} ({ieraksts['tips']} ({ieraksts['zanrs']})) - {ieraksts['vertejums']}/10 [{ieraksts['statuss']}]\n\n"
         saraksta_logs.insert(tk.END, teksts)
 
 def pievienot_ierakstu():
