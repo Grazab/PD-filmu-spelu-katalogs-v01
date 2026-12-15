@@ -14,7 +14,7 @@ Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
 TODO: pievieno īsu lietotāja ceļvedi.
 
 ## MI rīku izmantošana
-TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
+MI rīki tika lietoti priekš konsultēšanās neskaidrību gadījumā, kā arī padomiem kā lietot Costumtkinter and tkinter. Kā arī lietoju github copilot, lai padarītu koda rakstīšanu ātrāku un efektīvāku,
 
 ## Licence
 MIT , jo šī License ļauj jebkuram lietot kodu, to mainīt, bet tā noņem no manis vainu, ja kautkas nestrādā kā gaidīts. 
