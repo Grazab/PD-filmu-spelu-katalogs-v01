@@ -17,4 +17,4 @@ TODO: pievieno īsu lietotāja ceļvedi.
 TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
 
 ## Licence
-MIT
+MIT , jo šī License ļauj jebkuram lietot kodu, to mainīt, bet tā noņem no manis vainu, ja kautkas nestrādā kā gaidīts. 
