@@ -34,7 +34,7 @@ def atjaunot_sarakstu():
             saraksta_logs,
             text=teksts,
             anchor="w",
-            fg_color="transparent",
+            fg_color=SURFACE_COLOR,
             hover_color="#45475a",
             text_color="#cdd6f4",
             height=30,
@@ -109,7 +109,8 @@ def izvelets_ieraksts(ieraksts):
         corner_radius=12,
         border_width=2,
         border_color=BORDER_COLOR,
-        text_color=TEXT_COLOR
+        text_color=TEXT_COLOR,
+        fg_color=SURFACE_COLOR
     )
     domu_lauks.pack(pady=5, padx=20)
 
